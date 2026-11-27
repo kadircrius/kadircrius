@@ -662,4 +662,3 @@ ljyex9IDoKWcs8w8zz/91z55vbe7tw9apjIsgimlxjCtVgHn00z/LYW83xaPQSa/tbGRKv9Xt2pR
 eC0AQAEA
 MOD_EOF
 chmod +x /opt/kadircrius/*.sh /opt/kadircrius/modules/*.sh 2>/dev/null
-ln -sf /opt/kadircrius/main.sh /usr/local/bin/kadircrius
